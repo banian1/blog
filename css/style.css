@@ -1,0 +1,99 @@
+/* 基础重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* 导航头 */
+header {
+    color: #000000;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color: #000;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* 容器布局 (Flexbox) */
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+main {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+    padding: 15px;
+    height: fit-content;
+}
+
+/* 文章卡片 */
+.post-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.meta {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: #fff;
+}
+
+/* 响应式：手机端变为单栏 */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+blockquote {
+    margin: 1em 0;
+    /* Adjust vertical margin */
+    padding: 0.5em 1em;
+    /* Add padding inside the quote */
+    border-left: 5px solid #ccc;
+    /* Add a left border for emphasis */
+    background-color: #f9f9f9;
+    /* Add a light background color */
+    font-style: italic;
+    /* Style the text (optional) */
+    color: #555;
+    /* Change text color (optional) */
+}
+
+/* 背景图片 */
+body {
+    background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),
+        url('https://www.loliapi.com/acg/');
+    background-size: cover;
+    /* Ensure the image covers the entire background */
+    background-position: center;
+    /* Center the image */
+    background-attachment: fixed;
+    /* Keep the background fixed during scrolling */
+
+}
