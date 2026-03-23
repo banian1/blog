@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="css/style.css"><p>Android uses many block devices primarily due to its <strong>A/B (seamless) update system</strong> and <strong>modular architecture</strong>.</p>
+<ol>
+<li><strong>Loop Devices (<code>loop0</code>–<code>loop37</code>):</strong> Modern Android uses "Project Treble" and dynamic partitions. System components are packaged as APEX or overlay files mounted as loop devices. This allows Google and manufacturers to update specific modules (like runtime libraries or Wi-Fi drivers) without flashing the entire system image.</li>
+<li><strong>Small Partitions (<code>sdb</code>–<code>sdf</code>, <code>sde1</code>–<code>sde59</code>):</strong> The storage is heavily subdivided for security and stability. Separate partitions exist for bootloaders, radio firmware, DSP, modem logs, and recovery. If one component fails (e.g., Bluetooth firmware), it doesn't corrupt the main OS.</li>
+<li><strong>ZRAM (<code>zram0</code>):</strong> This is a compressed block device in RAM used as swap space to manage memory efficiently on mobile devices.</li>
+</ol>
+<p>Essentially, this fragmentation isolates failures, enables background updates, and enhances security by restricting access to critical subsystems.</p>
+<hr />
+<p><strong>Corrections to your writing:</strong>
+*   "why is so many blk" → "Why <strong>are there</strong> so many <strong>block devices</strong>..."
+*   "in andriod" → "in <strong>Android</strong>?"
+*   "Answer in under 200 words.Please fix..." → Add a space after the period: "...words. Please fix..."</p>
